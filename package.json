@@ -1,0 +1,12 @@
+ {
+  "name": "studymate-ai",
+  "version": "1.0.0",
+  "description": "StudyMate AI educational web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
